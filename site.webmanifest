@@ -1,0 +1,12 @@
+{
+  "short_name": "LucasW",
+  "name": "Lucas Wessel Portfolio",
+  "icons": [{
+    "src": "icon.svg",
+    "type": "image/svg+xml",
+    "sizes": "any"
+  }],
+  "start_url": "/?utm_source=homescreen",
+  "background_color": "#090b16",
+  "theme_color": "#090b16"
+}

@@ -1,0 +1,43 @@
+<svg width="900" height="620" viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Developer setup illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#151c44"/>
+      <stop offset="100%" stop-color="#0b1028"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6f7dff"/>
+      <stop offset="100%" stop-color="#38d9c8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="620" rx="26" fill="url(#bg)"/>
+
+  <circle cx="120" cy="110" r="52" fill="#202b63"/>
+  <circle cx="760" cy="130" r="72" fill="#1d2555"/>
+  <circle cx="800" cy="520" r="40" fill="#182045"/>
+
+  <rect x="140" y="120" width="620" height="340" rx="20" fill="#0f1736" stroke="#2f3a7a" stroke-width="2"/>
+  <rect x="168" y="150" width="564" height="286" rx="14" fill="#0b1230"/>
+
+  <rect x="168" y="150" width="564" height="34" rx="14" fill="#131d4c"/>
+  <circle cx="190" cy="167" r="6" fill="#ff6b6b"/>
+  <circle cx="212" cy="167" r="6" fill="#ffd166"/>
+  <circle cx="234" cy="167" r="6" fill="#06d6a0"/>
+
+  <rect x="192" y="205" width="210" height="16" rx="8" fill="#2d3a80"/>
+  <rect x="192" y="235" width="320" height="12" rx="6" fill="#273470"/>
+  <rect x="192" y="258" width="300" height="12" rx="6" fill="#273470"/>
+  <rect x="192" y="281" width="240" height="12" rx="6" fill="#273470"/>
+
+  <rect x="520" y="214" width="188" height="140" rx="14" fill="#121d47" stroke="#31408a"/>
+  <path d="M552 250h38l20 26h40" stroke="url(#accent)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="552" cy="250" r="8" fill="#7d8cff"/>
+  <circle cx="610" cy="276" r="8" fill="#52dfcf"/>
+  <circle cx="650" cy="276" r="8" fill="#7d8cff"/>
+
+  <rect x="120" y="482" width="660" height="32" rx="16" fill="#111a41"/>
+
+  <rect x="390" y="440" width="120" height="24" rx="12" fill="url(#accent)"/>
+  <text x="450" y="457" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0b1130">build deploy repeat</text>
+</svg>
+

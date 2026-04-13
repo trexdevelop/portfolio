@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucas Wessel | Softwareentwickler</title>
+  <meta name="description" content="Portfolio von Lucas Wessel - Softwareentwickler mit Fokus auf moderne Webentwicklung und Java-Stacks.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta property="og:title" content="Lucas Wessel | Softwareentwickler">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="icon.svg">
+  <meta property="og:image:alt" content="Portfolio Vorschau von Lucas Wessel">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#090b16">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Zum Inhalt springen</a>
+
+  <header class="site-header" id="home">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Lucas<span>Wessel</span></a>
+      <div class="lang-switch" aria-label="Language switcher">
+        <button class="lang-btn active" type="button" data-lang="de">DE</button>
+        <button class="lang-btn" type="button" data-lang="en">EN</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="menu" id="main-menu">
+        <li><a href="#about" data-i18n="nav.about">Über mich</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projekte</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container reveal">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Softwareentwickler Portfolio</p>
+          <h1 data-i18n="hero.title">Ich baue mit Java und Python moderne Software, die sauber läuft und einfach Spaß macht.</h1>
+          <p class="hero-text" data-i18n="hero.text">Ich bin Lucas Wessel, Softwareentwickler mit Fokus auf Java, moderne Frontends und performante Webanwendungen.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="hero.primary">Projekte ansehen</a>
+            <a class="btn btn-secondary" href="#contact" data-i18n="hero.secondary">Kontakt aufnehmen</a>
+          </div>
+          <ul class="hero-stats" aria-label="Quick portfolio stats">
+            <li><strong>Java</strong><span data-i18n="stats.one">Backend Fokus</span></li>
+            <li><strong>React + Vue</strong><span data-i18n="stats.two">Frontend Vielfalt</span></li>
+            <li><strong>Spring Boot</strong><span data-i18n="stats.three">Skalierbare APIs</span></li>
+          </ul>
+        </div>
+        <aside class="hero-visual" aria-label="Developer visual">
+          <div class="hero-visual-card">
+            <img class="hero-image" src="img/dev-hero.svg" alt="Illustration mit Laptop, Code und Developer-Setup">
+            <p class="hero-visual-badge">Java + Python + Frontend</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="about">
+      <h2 data-i18n="about.title">Über mich</h2>
+      <p data-i18n="about.text">Ich entwickle moderne Softwarelösungen von der Idee bis zum Deployment. Mein Schwerpunkt liegt auf Java und Spring Boot im Backend sowie React, Angular und Vue.js im Frontend. Ich arbeite gerne strukturiert, sauber und mit Blick auf nachhaltige Codequalität.</p>
+    </section>
+
+    <section class="section container reveal" id="skills">
+      <h2 data-i18n="skills.title">Skills</h2>
+      <div class="chip-grid" role="list" aria-label="Technical skills">
+        <span role="listitem" class="chip skill-chip skill-java"><i class="fa-brands fa-java" aria-hidden="true"></i>Java</span>
+        <span role="listitem" class="chip skill-chip skill-python"><i class="fa-brands fa-python" aria-hidden="true"></i>Python</span>
+        <span role="listitem" class="chip skill-chip skill-spring"><i class="fa-solid fa-leaf" aria-hidden="true"></i>Spring Boot</span>
+        <span role="listitem" class="chip skill-chip skill-vaadin"><i class="fa-solid fa-layer-group" aria-hidden="true"></i>Vaadin</span>
+        <span role="listitem" class="chip skill-chip skill-react"><i class="fa-brands fa-react" aria-hidden="true"></i>React</span>
+        <span role="listitem" class="chip skill-chip skill-angular"><i class="fa-brands fa-angular" aria-hidden="true"></i>Angular</span>
+        <span role="listitem" class="chip skill-chip skill-vue"><i class="fa-brands fa-vuejs" aria-hidden="true"></i>Vue.js</span>
+        <span role="listitem" class="chip skill-chip skill-html"><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML</span>
+        <span role="listitem" class="chip skill-chip skill-css"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS</span>
+        <span role="listitem" class="chip skill-chip skill-tailwind"><i class="fa-solid fa-wind" aria-hidden="true"></i>Tailwind CSS</span>
+        <span role="listitem" class="chip skill-chip skill-cpp"><i class="fa-solid fa-code" aria-hidden="true"></i>C++</span>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="projects">
+      <h2 data-i18n="projects.title">Neueste GitHub Projekte</h2>
+      <p data-i18n="projects.subtitle">Automatisch geladen von meinem öffentlichen GitHub-Profil.</p>
+      <div class="project-grid" id="project-grid"></div>
+      <p class="project-status" id="project-status" data-i18n="projects.loading">Projekte werden geladen...</p>
+    </section>
+
+    <section class="section container contact reveal" id="contact">
+      <h2 data-i18n="contact.title">Kontakt</h2>
+      <p data-i18n="contact.text">Du hast eine Projektidee oder suchst Verstärkung für dein Team? Schreib mir gerne direkt.</p>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="mailto:lucas.wessel@t-online.de">lucas.wessel@t-online.de</a>
+        <a class="btn btn-secondary" href="https://github.com/trexdevelop" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/lucas-wessel-0354362b0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><span id="year"></span> Lucas Wessel. <span data-i18n="footer.built">Gebaut mit HTML, CSS und JavaScript.</span></p>
+    <p class="footer-links">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="oss-hinweise.html">OSS-Hinweise</a>
+    </p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>

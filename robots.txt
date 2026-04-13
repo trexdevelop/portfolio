@@ -1,0 +1,5 @@
+# www.robotstxt.org/
+
+# Block crawling for private application usage
+User-agent: *
+Disallow: /
