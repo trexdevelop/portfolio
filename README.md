@@ -1,4 +1,4 @@
-# Portfolio Website - Lucas Wessel
+# Portfolio Website
 
 Modernes, responsives Developer-Portfolio mit **HTML**, **CSS**, **JavaScript** und **Webpack**.
 
